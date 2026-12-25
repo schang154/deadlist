@@ -1,15 +1,15 @@
 {
-  "last_pull_date": "2026-10-07",
-  "row_count": 2920,
+  "last_pull_date": "2026-12-25",
+  "row_count": 2953,
   "previous_row_count": 2920,
-  "new_rows": 0,
+  "new_rows": 33,
   "source": "Ministry of Justice, Taiwan | 中華民國法務部",
   "focus_region_start_date": "2025-07-22",
   "focus_region_counts": {
-    "宜蘭縣": 14,
-    "花蓮縣": 15,
-    "臺東縣": 3,
-    "屏東縣": 15
+    "宜蘭縣": 16,
+    "花蓮縣": 18,
+    "臺東縣": 4,
+    "屏東縣": 16
   },
   "focus_region_previous_counts": {
     "宜蘭縣": 14,
