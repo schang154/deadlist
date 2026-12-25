@@ -1,4 +1,4 @@
-name: Three Day Data Refresh
+name: Seven Day Data Refresh
 
 on:
   schedule:
